@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    
+    <!-- Package Information -->
+    <PackageId>WebIndexer.SharedKernel</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>WebIndexer Team</Authors>
+    <Company>WebIndexer</Company>
+    <Product>WebIndexer Shared Kernel</Product>
+    <Description>Shared kernel containing domain entities, integration events, and common abstractions for the WebIndexer application.</Description>
+    <Copyright>Copyright © 2024 WebIndexer</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/webindexer/sharedkernel</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/webindexer/sharedkernel</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>webindexer;domain;events;sharedkernel;ddd</PackageTags>
+    
+    <!-- Build Configuration -->
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageOutputPath>./nupkgs</PackageOutputPath>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+</Project>

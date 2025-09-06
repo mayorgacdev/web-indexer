@@ -1,0 +1,19 @@
+@WebIndexerSearch_HostAddress = http://localhost:5062
+
+### Buscar sitios web
+GET {{WebIndexerSearch_HostAddress}}/api/search?query=ejemplo&page=1&perPage=10
+Accept: application/json
+
+###
+
+### Buscar sitios web (solo query requerida)
+GET {{WebIndexerSearch_HostAddress}}/api/search?query=git
+Accept: application/json
+
+###
+
+### Obtener estadísticas de búsqueda
+GET {{WebIndexerSearch_HostAddress}}/api/search/stats
+Accept: application/json
+
+###

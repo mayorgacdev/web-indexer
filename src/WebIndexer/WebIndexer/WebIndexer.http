@@ -1,0 +1,22 @@
+### Create Website
+
+POST http://localhost:5237/websites
+Content-Type: application/json
+
+{
+    "url": "https://example.com",
+    "title": "Example Website",
+    "description": "This is an example website for testing purposes",
+    "faviconUrl": "https://example.com/favicon.ico"
+}
+
+### Create Website - Another Example
+POST http://localhost:5237/websites
+Content-Type: application/json
+
+{
+    "url": "https://github.com",
+    "title": "GitHub",
+    "description": "The world's leading software development platform",
+    "faviconUrl": "https://github.com/favicon.ico"
+}

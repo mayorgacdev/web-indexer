@@ -1,0 +1,51 @@
+@WebIndexerGateway_HostAddress = http://localhost:5106
+
+### Gateway Health Check
+GET {{WebIndexerGateway_HostAddress}}/health
+Accept: application/json
+
+###
+
+### Gateway Info
+GET {{WebIndexerGateway_HostAddress}}/
+Accept: application/json
+
+###
+
+### Search API - Search websites (proxied to WebIndexerSearch:5062)
+GET {{WebIndexerGateway_HostAddress}}/api/search?query=test&page=1&perPage=10
+Accept: application/json
+
+###
+
+### Search API - Get stats (proxied to WebIndexerSearch:5062)
+GET {{WebIndexerGateway_HostAddress}}/api/search/stats
+Accept: application/json
+
+###
+
+### Websites API - Create website (proxied to WebIndexer:5237)
+POST {{WebIndexerGateway_HostAddress}}/websites
+Content-Type: application/json
+
+{
+  "url": "https://example.com",
+  "title": "Example Website",
+  "description": "An example website for testing",
+  "faviconUrl": "https://example.com/favicon.ico"
+}
+
+###
+
+### Websites API - Create another website (proxied to WebIndexer:5237)
+POST {{WebIndexerGateway_HostAddress}}/websites
+Content-Type: application/json
+
+{
+  "url": "https://github.com",
+  "title": "GitHub",
+  "description": "The world's leading software development platform",
+  "faviconUrl": "https://github.com/favicon.ico"
+}
+
+###
